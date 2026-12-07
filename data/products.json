@@ -1,6 +1,6 @@
 {
   "source": "https://www.yamaha-motor.co.id/",
-  "scrapedAt": "2026-11-30T01:02:41.196Z",
+  "scrapedAt": "2026-12-07T00:53:34.347Z",
   "count": 28,
   "products": [
     {
@@ -303,7 +303,7 @@
         }
       ],
       "priceFrom": 20400000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "freego-125",
@@ -319,6 +319,11 @@
           "price": 24650000,
           "priceLabel": "Harga Rekomendasi OTR Jakarta",
           "colors": [
+            {
+              "name": "Matte Green",
+              "hex": "#263336",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314005774863U71661.png"
+            },
             {
               "name": "Magma Black",
               "hex": "#2c2324",
@@ -337,9 +342,19 @@
           "priceLabel": "Harga Rekomendasi OTR Jakarta",
           "colors": [
             {
-              "name": "Putih",
+              "name": "Glossy Blue",
+              "hex": "#0054d1",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120314344729735M56553.png"
+            },
+            {
+              "name": "Glossy Black",
+              "hex": "#101010",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202612031434009005K81805.png"
+            },
+            {
+              "name": "White",
               "hex": "#ffffff",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025060914390790747E27231.png"
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120318315196338K23527.png"
             },
             {
               "name": "Red",
@@ -361,6 +376,11 @@
       ],
       "features": [
         {
+          "title": "Yamaha Motorcycle Connect",
+          "description": "Teknologi pertama dikelasnya yang menghubungkan sepeda motor dengan smartphone melalui aplikasi Y-Connect untuk menginformasikan notifikasi pesan & telepon, rekomendasi perawatan, rincian berkendara serta lokasi parkir.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434240610Z27747.jpg"
+        },
+        {
           "title": "5 Years Warranty",
           "description": "Garansi 5 Tahun/50.000 Km meliputi rangka (Frame)*, komponen FI, DiASil Cylinder & Forged Piston**. *Hanya berlaku untuk sepeda motor matic Yamaha. **Syarat dan ketentuan berlaku, lihat pada Buku Service dan Garansi.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2023100609054696676X81501.png"
@@ -379,11 +399,6 @@
           "title": "Wide Tubeless Tire",
           "description": "Semakin stabil saat berkendara.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434240552W46974.jpg"
-        },
-        {
-          "title": "Yamaha Motorcycle Connect",
-          "description": "Teknologi pertama dikelasnya yang menghubungkan sepeda motor dengan smartphone melalui aplikasi Y-Connect untuk menginformasikan notifikasi pesan & telepon, rekomendasi perawatan, rincian berkendara serta lokasi parkir.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434240610Z27747.jpg"
         },
         {
           "title": "Blue Core 125CC with SMG",
@@ -411,16 +426,6 @@
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434219576D5220.jpg"
         },
         {
-          "title": "Stop & Start System",
-          "description": "Fitur canggih dengan sistem otomatis yang membuat mesin stop atau mati saat berhenti lebih dari 5 detik dan Start atau menyala kembali saat tuas gas diputar.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2022110312440822034F65424.jpg"
-        },
-        {
-          "title": "Sporty LED Headlight",
-          "description": "Lampu depan LED dengan tampilan desain baru yang lebih sporty, dilengkapi dengan \"Blue Inner Lens\" pada LED Position Light yang membuat tampilan semakin berkelas.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434267158Y6930.jpg"
-        },
-        {
           "title": "Hazard Lamp",
           "description": "Memberi tanda dalam situasi darurat (sesuai UU No. 22 Tahun 2009 peraturan berlalu lintas pasal 121 ayat1).",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434288142L71122.jpg"
@@ -439,6 +444,16 @@
           "title": "Smart Front Refuel",
           "description": "Pengisian bensin lebih praktis tanpa membuka jok.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434260211I65941.jpg"
+        },
+        {
+          "title": "Stop & Start System",
+          "description": "Fitur canggih dengan sistem otomatis yang membuat mesin stop atau mati saat berhenti lebih dari 5 detik dan Start atau menyala kembali saat tuas gas diputar.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2022110312440822034F65424.jpg"
+        },
+        {
+          "title": "Sporty LED Headlight",
+          "description": "Lampu depan LED dengan tampilan desain baru yang lebih sporty, dilengkapi dengan \"Blue Inner Lens\" pada LED Position Light yang membuat tampilan semakin berkelas.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434267158Y6930.jpg"
         }
       ],
       "specs": [
@@ -611,7 +626,7 @@
         }
       ],
       "priceFrom": 22865000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "gear-125",
@@ -907,7 +922,7 @@
         }
       ],
       "priceFrom": 19495000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "gear-ultima",
@@ -1202,7 +1217,7 @@
         }
       ],
       "priceFrom": 20240000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "mio-m3",
@@ -1211,7 +1226,7 @@
       "name": "Yamaha Mio M3 125",
       "category": "matic",
       "description": "Yamaha Mio M3 125 is a modern automatic scooter powered by a 125cc Blue Core engine — efficient, powerful, and reliable. Features include Smart Lock System, Eco Indicator, spacious underseat storage, and Smart Stand Side Switch for safer everyday riding.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/2025051913533472814Q20921.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612041446114832F.png",
       "variants": [
         {
           "name": "Mio M3 125",
@@ -1219,29 +1234,39 @@
           "priceLabel": "Harga Rekomendasi OTR Jakarta",
           "colors": [
             {
+              "name": "Orange Blue",
+              "hex": "#e03c06",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414421824788O95523.png"
+            },
+            {
+              "name": "Blue",
+              "hex": "#1686c4",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414424894730O14678.png"
+            },
+            {
+              "name": "Grey",
+              "hex": "#a4b0b8",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414440972458U52151.png"
+            },
+            {
+              "name": "Black",
+              "hex": "#000000",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120414443582113Q33942.png"
+            },
+            {
               "name": "Metallic Cyan",
               "hex": "#008b8b",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911283817688W57116.png"
-            },
-            {
-              "name": "Metallic White",
-              "hex": "#ffffff",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911302918364Q25138.png"
-            },
-            {
-              "name": "Metallic Red",
-              "hex": "#ff0000",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911290160771I39257.png"
-            },
-            {
-              "name": "Metallic Black",
-              "hex": "#000000",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025051911292554271E73676.png"
             }
           ]
         }
       ],
       "features": [
+        {
+          "title": "Smart Lock System",
+          "description": "Untuk mengunci rem saat berhenti di tanjakan atau turunan. Praktis, cukup dengan satu jari.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202505191335342967K45177.jpg"
+        },
         {
           "title": "Gantungan Barang",
           "description": "Memudahkan anda untuk membawa barang kemana pun.",
@@ -1276,11 +1301,6 @@
           "title": "Blue Core",
           "description": "Mesin Blue Core 125cc yang Efisien, Bertenaga & Handal.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025051913353429284F88842.jpg"
-        },
-        {
-          "title": "Smart Lock System",
-          "description": "Untuk mengunci rem saat berhenti di tanjakan atau turunan. Praktis, cukup dengan satu jari.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202505191335342967K45177.jpg"
         },
         {
           "title": "Bagasi Luas & Lega",
@@ -1427,16 +1447,16 @@
           "group": "Kelistrikan",
           "items": [
             {
-              "label": "Sistem Pengapian",
-              "value": "TCI"
-            },
-            {
               "label": "Battery",
               "value": "YTZ4V/GTZ4V"
             },
             {
               "label": "Tipe Busi",
               "value": "NGK/CR6HSA"
+            },
+            {
+              "label": "Sistem Pengapian",
+              "value": "TCI"
             }
           ]
         }
@@ -1465,7 +1485,7 @@
         }
       ],
       "priceFrom": 18905000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "x-ride",
@@ -1773,7 +1793,7 @@
         }
       ],
       "priceFrom": 21135000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "all-new-aerox155-connected",
@@ -2199,7 +2219,7 @@
       ],
       "faq": [],
       "priceFrom": 29380000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "aerox-alpha",
@@ -2587,7 +2607,7 @@
         }
       ],
       "priceFrom": 30700000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "lexi-lx-155",
@@ -2917,7 +2937,7 @@
         }
       ],
       "priceFrom": 27850000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "nmax-turbo",
@@ -3335,7 +3355,7 @@
         }
       ],
       "priceFrom": 34565000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "all-new-nmax155-connected",
@@ -3672,7 +3692,7 @@
         }
       ],
       "priceFrom": 32175000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "tmax-tech-max",
@@ -3933,7 +3953,7 @@
         }
       ],
       "priceFrom": 455000000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "xmax-connected",
@@ -4397,7 +4417,7 @@
         }
       ],
       "priceFrom": 70015000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "fazzio",
@@ -4883,7 +4903,7 @@
         }
       ],
       "priceFrom": 22820000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "grand-filano",
@@ -5291,7 +5311,7 @@
         }
       ],
       "priceFrom": 28665000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "mt15",
@@ -5686,7 +5706,7 @@
         }
       ],
       "priceFrom": 41215000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "mt25",
@@ -5938,7 +5958,7 @@
         }
       ],
       "priceFrom": 66450000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "all-new-r15-connected",
@@ -6289,7 +6309,7 @@
         }
       ],
       "priceFrom": 42200000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "r25",
@@ -6577,7 +6597,7 @@
         }
       ],
       "priceFrom": 76250000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "vixion",
@@ -6842,7 +6862,7 @@
         }
       ],
       "priceFrom": 31450000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "xsr-155",
@@ -7179,7 +7199,7 @@
         }
       ],
       "priceFrom": 40265000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "jupiter-z1",
@@ -7408,7 +7428,7 @@
         }
       ],
       "priceFrom": 22580000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "mx-king-150",
@@ -7417,7 +7437,7 @@
       "name": "Yamaha MX King 150",
       "category": "moped",
       "description": "Yamaha MX King 150 adalah motor bebek sport bermesin 150cc VVA berdesain crosser agresif dengan Monocross Suspension, LED headlight, Full Digital Speedometer, dan ABS (varian tertinggi). Tersedia 2 varian: Standard dan ABS.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202606190939128383S.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612051551398967P.png",
       "variants": [
         {
           "name": "MX King 150 Prima Pramac Livery",
@@ -7449,6 +7469,21 @@
           "priceLabel": "Harga Rekomendasi OTR Jakarta",
           "colors": [
             {
+              "name": "Blue Orange",
+              "hex": "#505ba6",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515504440330T62848.png"
+            },
+            {
+              "name": "Blue (New)",
+              "hex": "#253ea5",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515502254367C84972.png"
+            },
+            {
+              "name": "Black Grey",
+              "hex": "#000000",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120515493512845T2170.png"
+            },
+            {
               "name": "Blue",
               "hex": "#000088",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815501128784Y48788.png"
@@ -7457,11 +7492,6 @@
               "name": "CyberCity",
               "hex": "#5e51ab",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815502299713A93187.png"
-            },
-            {
-              "name": "Silver",
-              "hex": "#999999",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2025120815502963133Z5037.png"
             }
           ]
         }
@@ -7478,19 +7508,24 @@
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512719892F22669.jpg"
         },
         {
-          "title": "LED Head Light",
-          "description": "Sporty style design 3 LED ( 2 Low Beam, 1 High Beam ) Head Light memberikan penerangan maksimal saat berkendara.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512749879D73061.jpg"
-        },
-        {
           "title": "New Graphic Design",
           "description": "Memiliki desain grafis yang simetris dan semakin sporty dengan garis yang tebal dan terinspirasi dari konsep downforce berwarna bold yang dipadukan aksen cerah untuk kesan speedy yang merupakan ciri khas kuat MX King 150.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512762656Y12459.jpg"
         },
         {
+          "title": "LED Head Light",
+          "description": "Sporty style design 3 LED ( 2 Low Beam, 1 High Beam ) Head Light memberikan penerangan maksimal saat berkendara.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512749879D73061.jpg"
+        },
+        {
           "title": "150cc FI, Engine Liquid Cooled System",
           "description": "Teknologi mesin balap yang memaksimalkan perfoma dengan mesin 4 valve 150cc Fuel Injection dilengkapi dengan Forged Piston, DiAsil Cylinder serta Liquid Cooled System.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2024121208435576018B92898.png"
+        },
+        {
+          "title": "Full Digital Speedometer",
+          "description": "Tampil dengan teknologi yang baru dengan full LCD speedometer yang modern dan informatif bagi pengendara.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202512081551277809N80291.jpg"
         },
         {
           "title": "Wide Tubeless Tire",
@@ -7501,11 +7536,6 @@
           "title": "Yamaha 70th Anniversary Livery",
           "description": "Emblem, warna, dan desain eksklusif Yamaha 70th Anniversary yang prestisius, melambangkan pencapaian besar penuh ketangguhan dan keunggulan, sekaligus menjadi identitas pembeda yang membuat Anda bagian dari sejarah Yamaha.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2026012212575911383D8723.jpg"
-        },
-        {
-          "title": "Full Digital Speedometer",
-          "description": "Tampil dengan teknologi yang baru dengan full LCD speedometer yang modern dan informatif bagi pengendara.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202512081551277809N80291.jpg"
         }
       ],
       "specs": [
@@ -7716,7 +7746,7 @@
         }
       ],
       "priceFrom": 29200000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "vega-force",
@@ -7945,7 +7975,7 @@
         }
       ],
       "priceFrom": 19900000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "wr155r",
@@ -8245,7 +8275,7 @@
         }
       ],
       "priceFrom": 41275000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "yz125x",
@@ -8430,7 +8460,7 @@
         }
       ],
       "priceFrom": 99800000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "yz250fx",
@@ -8619,7 +8649,7 @@
         }
       ],
       "priceFrom": 140000000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     },
     {
       "id": "yz250x",
@@ -8804,7 +8834,7 @@
         }
       ],
       "priceFrom": 132000000,
-      "scrapedAt": "2026-11-30T01:02:41.196Z"
+      "scrapedAt": "2026-12-07T00:53:34.347Z"
     }
   ]
 }

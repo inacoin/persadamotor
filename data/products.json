@@ -1,6 +1,6 @@
 {
   "source": "https://www.yamaha-motor.co.id/",
-  "scrapedAt": "2026-12-07T00:53:34.347Z",
+  "scrapedAt": "2026-12-14T08:27:58.868Z",
   "count": 28,
   "products": [
     {
@@ -303,7 +303,7 @@
         }
       ],
       "priceFrom": 20400000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "freego-125",
@@ -312,7 +312,7 @@
       "name": "Yamaha FreeGo 125",
       "category": "matic",
       "description": "Yamaha FreeGo 125 Connected memadukan berbagai aspek kecanggihan dalam satu sentuhan terbaik. Dilengkapi mesin Blue Core 125cc dengan Smart Motor Generator (SMG), Stop & Start System, bagasi besar 25L, Smart Key System, Smart Front Refuel, Sporty LED Headlight, Hazard Lamp, dan Electric Power Socket.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202506091443425485Y97917.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612071549039968S.png",
       "variants": [
         {
           "name": "Connected",
@@ -446,14 +446,14 @@
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434260211I65941.jpg"
         },
         {
-          "title": "Stop & Start System",
-          "description": "Fitur canggih dengan sistem otomatis yang membuat mesin stop atau mati saat berhenti lebih dari 5 detik dan Start atau menyala kembali saat tuas gas diputar.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2022110312440822034F65424.jpg"
-        },
-        {
           "title": "Sporty LED Headlight",
           "description": "Lampu depan LED dengan tampilan desain baru yang lebih sporty, dilengkapi dengan \"Blue Inner Lens\" pada LED Position Light yang membuat tampilan semakin berkelas.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025060914434267158Y6930.jpg"
+        },
+        {
+          "title": "Stop & Start System",
+          "description": "Fitur canggih dengan sistem otomatis yang membuat mesin stop atau mati saat berhenti lebih dari 5 detik dan Start atau menyala kembali saat tuas gas diputar.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2022110312440822034F65424.jpg"
         }
       ],
       "specs": [
@@ -626,7 +626,7 @@
         }
       ],
       "priceFrom": 22865000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "gear-125",
@@ -922,7 +922,7 @@
         }
       ],
       "priceFrom": 19495000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "gear-ultima",
@@ -1217,7 +1217,7 @@
         }
       ],
       "priceFrom": 20240000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "mio-m3",
@@ -1485,7 +1485,7 @@
         }
       ],
       "priceFrom": 18905000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "x-ride",
@@ -1793,7 +1793,7 @@
         }
       ],
       "priceFrom": 21135000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "all-new-aerox155-connected",
@@ -2219,7 +2219,7 @@
       ],
       "faq": [],
       "priceFrom": 29380000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "aerox-alpha",
@@ -2607,7 +2607,7 @@
         }
       ],
       "priceFrom": 30700000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "lexi-lx-155",
@@ -2937,7 +2937,7 @@
         }
       ],
       "priceFrom": 27850000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "nmax-turbo",
@@ -2946,7 +2946,7 @@
       "name": "Yamaha NMAX",
       "category": "maxi",
       "description": "Yamaha NMAX Turbo adalah varian unggulan NMAX dengan Turbo mode akselerasi, TFT Display premium, Y-Connect, dan ABS. Tersedia 2 varian: Turbo dan Turbo Tech Max.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/2025111019384188604L75511.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612071517426268X.png",
       "variants": [
         {
           "name": "\"TURBO\" TECH MAX Ultimate",
@@ -2954,14 +2954,14 @@
           "priceLabel": "Harga Rekomendasi (Termasuk Aksesoris) OTR Jakarta",
           "colors": [
             {
+              "name": "Matte Green",
+              "hex": "#263336",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120715121146967G67533.png"
+            },
+            {
               "name": "Ceramic Grey",
               "hex": "#999999",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026011411065945811R98632.png"
-            },
-            {
-              "name": "Elixir Dark Silver",
-              "hex": "#c9c9cd",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026011411071096238K87179.png"
             }
           ]
         },
@@ -2983,14 +2983,14 @@
           "priceLabel": "Harga Rekomendasi (Termasuk Aksesoris) OTR Jakarta",
           "colors": [
             {
-              "name": "Ceramic Grey",
-              "hex": "#999999",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026112009075927087S40820.png"
-            },
-            {
               "name": "Matte Green",
               "hex": "#263336",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026112009083814292U45109.png"
+            },
+            {
+              "name": "Ceramic Grey",
+              "hex": "#999999",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026112009075927087S40820.png"
             }
           ]
         },
@@ -3000,14 +3000,14 @@
           "priceLabel": "Harga Rekomendasi (Termasuk Aksesoris) OTR Jakarta",
           "colors": [
             {
-              "name": "Ceramic Grey",
-              "hex": "#999999",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202611200910166442K3825.png"
-            },
-            {
               "name": "Matte Green",
               "hex": "#263336",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026112009094651189H70694.png"
+            },
+            {
+              "name": "Ceramic Grey",
+              "hex": "#999999",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202611200910166442K3825.png"
             }
           ]
         },
@@ -3028,6 +3028,11 @@
           "price": 35555000,
           "priceLabel": "Harga Rekomendasi (Termasuk Aksesoris) OTR Jakarta",
           "colors": [
+            {
+              "name": "Light Grey",
+              "hex": "#788a94",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120715153634981D13025.png"
+            },
             {
               "name": "Matte Blue",
               "hex": "#1f3e65",
@@ -3068,6 +3073,11 @@
           "priceLabel": "Harga Rekomendasi (Termasuk Aksesoris) OTR Jakarta",
           "colors": [
             {
+              "name": "Light Grey",
+              "hex": "#788a94",
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026120715154590639C48591.png"
+            },
+            {
               "name": "Matte Blue",
               "hex": "#1f3e65",
               "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/202611200914554038H64319.png"
@@ -3102,14 +3112,14 @@
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025111019384142552I16168.jpg"
         },
         {
-          "title": "Smart Key System",
-          "description": "Sistem kunci canggih tanpa anak kunci (keyless), dilengkapi fitur Answer Back System, memudahkan pengendara mencari posisi parkir motor.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2024061310005411439B32994.jpg"
-        },
-        {
           "title": "Stop & Start System",
           "description": "Stop & Start System (SSS) berfungsi untuk mengurangi konsumsi bahan bakar yang tidak perlu pada saat motor sedang berhenti.",
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2024061310005472229T10382.jpg"
+        },
+        {
+          "title": "Smart Key System",
+          "description": "Sistem kunci canggih tanpa anak kunci (keyless), dilengkapi fitur Answer Back System, memudahkan pengendara mencari posisi parkir motor.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2024061310005411439B32994.jpg"
         },
         {
           "title": "MAXi Riding Position",
@@ -3263,10 +3273,6 @@
           "group": "Rangka",
           "items": [
             {
-              "label": "Tipe Rangka",
-              "value": "Underbone"
-            },
-            {
               "label": "Suspensi Depan",
               "value": "Teleskopic"
             },
@@ -3289,6 +3295,10 @@
             {
               "label": "Rem Belakang",
               "value": "Hydraulic Single Disc Brake"
+            },
+            {
+              "label": "Tipe Rangka",
+              "value": "Underbone"
             }
           ]
         },
@@ -3355,7 +3365,7 @@
         }
       ],
       "priceFrom": 34565000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "all-new-nmax155-connected",
@@ -3692,7 +3702,7 @@
         }
       ],
       "priceFrom": 32175000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "tmax-tech-max",
@@ -3953,7 +3963,7 @@
         }
       ],
       "priceFrom": 455000000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "xmax-connected",
@@ -4417,7 +4427,7 @@
         }
       ],
       "priceFrom": 70015000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "fazzio",
@@ -4903,7 +4913,7 @@
         }
       ],
       "priceFrom": 22820000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "grand-filano",
@@ -5311,7 +5321,7 @@
         }
       ],
       "priceFrom": 28665000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "mt15",
@@ -5706,7 +5716,7 @@
         }
       ],
       "priceFrom": 41215000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "mt25",
@@ -5958,7 +5968,7 @@
         }
       ],
       "priceFrom": 66450000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "all-new-r15-connected",
@@ -6309,7 +6319,7 @@
         }
       ],
       "priceFrom": 42200000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "r25",
@@ -6597,7 +6607,7 @@
         }
       ],
       "priceFrom": 76250000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "vixion",
@@ -6862,7 +6872,7 @@
         }
       ],
       "priceFrom": 31450000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "xsr-155",
@@ -7199,7 +7209,7 @@
         }
       ],
       "priceFrom": 40265000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "jupiter-z1",
@@ -7428,7 +7438,7 @@
         }
       ],
       "priceFrom": 22580000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "mx-king-150",
@@ -7505,17 +7515,17 @@
         {
           "title": "Hazard Lamp",
           "description": "Untuk memberikan tanda dalam situasi darurat, sesuai UU no 22 tahun 2009 peraturan berlalu lintas pasal 121 ayat 1.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512719892F22669.jpg"
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202612071320329690A.jpg"
         },
         {
           "title": "New Graphic Design",
           "description": "Memiliki desain grafis yang simetris dan semakin sporty dengan garis yang tebal dan terinspirasi dari konsep downforce berwarna bold yang dipadukan aksen cerah untuk kesan speedy yang merupakan ciri khas kuat MX King 150.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512762656Y12459.jpg"
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202612071320325940V.jpg"
         },
         {
           "title": "LED Head Light",
           "description": "Sporty style design 3 LED ( 2 Low Beam, 1 High Beam ) Head Light memberikan penerangan maksimal saat berkendara.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512749879D73061.jpg"
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202612071320325143Y.jpg"
         },
         {
           "title": "150cc FI, Engine Liquid Cooled System",
@@ -7523,19 +7533,19 @@
           "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2024121208435576018B92898.png"
         },
         {
+          "title": "Yamaha 70th Anniversary Livery",
+          "description": "Emblem, warna, dan desain eksklusif Yamaha 70th Anniversary yang prestisius, melambangkan pencapaian besar penuh ketangguhan dan keunggulan, sekaligus menjadi identitas pembeda yang membuat Anda bagian dari sejarah Yamaha.",
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2026012212575911383D8723.jpg"
+        },
+        {
           "title": "Full Digital Speedometer",
           "description": "Tampil dengan teknologi yang baru dengan full LCD speedometer yang modern dan informatif bagi pengendara.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202512081551277809N80291.jpg"
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202612071320326823I.jpg"
         },
         {
           "title": "Wide Tubeless Tire",
           "description": "Dengan ban tubeless yang lebar dikelasnya dilengkapi dengan Desain Velg ring 17 inch membuat tampilan MX KING semakin sporty dan memiliki Double Disk Brake yang memaksimalkan pengereman dan keamanan dalam berkendara.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2025120815512741676P44024.jpg"
-        },
-        {
-          "title": "Yamaha 70th Anniversary Livery",
-          "description": "Emblem, warna, dan desain eksklusif Yamaha 70th Anniversary yang prestisius, melambangkan pencapaian besar penuh ketangguhan dan keunggulan, sekaligus menjadi identitas pembeda yang membuat Anda bagian dari sejarah Yamaha.",
-          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/2026012212575911383D8723.jpg"
+          "image": "https://www.yamaha-motor.co.id/uploads/products/overview/202612071320324833W.jpg"
         }
       ],
       "specs": [
@@ -7746,7 +7756,7 @@
         }
       ],
       "priceFrom": 29200000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "vega-force",
@@ -7975,7 +7985,7 @@
         }
       ],
       "priceFrom": 19900000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "wr155r",
@@ -8275,7 +8285,7 @@
         }
       ],
       "priceFrom": 41275000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "yz125x",
@@ -8284,7 +8294,7 @@
       "name": "Yamaha YZ125X",
       "category": "off-road",
       "description": "Yamaha YZ125X adalah motor off-road kompetisi bertipe Cross Country dengan mesin 125cc liquid-cooled 2-stroke reed-valve yang ringan, cepat, dan menyenangkan. Dilengkapi suspensi KYB® fully adjustable, ban Dunlop® Geomax AT81, rantai sealed O-ring, frame aluminium ringan presisi, transmisi 6-speed, dan ergonomis berkelas kompetisi enduro dan XC.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202606031052219193A.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612111113242628R.png",
       "variants": [
         {
           "name": "YZ125X",
@@ -8294,7 +8304,7 @@
             {
               "name": "Blue",
               "hex": "#000088",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026060310515421581Q19732.png"
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026121111125740933F94679.png"
             }
           ]
         }
@@ -8460,7 +8470,7 @@
         }
       ],
       "priceFrom": 99800000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "yz250fx",
@@ -8469,7 +8479,7 @@
       "name": "Yamaha YZ250FX",
       "category": "off-road",
       "description": "Yamaha YZ250FX adalah pembalap Cross Country (XC) dengan semua fitur untuk menang. Mengambil DNA dari YZ250F, motor ini menyematkan mesin DOHC 4-stroke 250cc 4 titanium valve berpendingin cairan, transmisi 6-speed, tangki besar 8.2L, Yamaha Power Tuner App, Electric Starter dengan lithium battery, suspensi KYB® fully adjustable, ban Dunlop® Geomax MX33 18 inch, skid plate kokoh, dan Advanced Bilateral Aluminum Frame.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202606031050479381F.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612111110402268D.png",
       "variants": [
         {
           "name": "YZ250FX",
@@ -8479,7 +8489,7 @@
             {
               "name": "Blue",
               "hex": "#000088",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026060310504041210L92658.png"
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026121111092132448H58095.png"
             }
           ]
         }
@@ -8574,10 +8584,6 @@
           "group": "Dimensi",
           "items": [
             {
-              "label": "L x W x H",
-              "value": "85.6 in x 32.5 in x 50.4 in (2174 mm x 826 mm x 1280 mm)"
-            },
-            {
               "label": "Seat Height",
               "value": "37.6 in (955 mm)"
             },
@@ -8604,6 +8610,10 @@
             {
               "label": "Wet Weight",
               "value": "245 lb (111 Kg)"
+            },
+            {
+              "label": "L x W x H",
+              "value": "85.6 in x 32.5 in x 50.4 in (2174 mm x 826 mm x 1280 mm)"
             }
           ]
         },
@@ -8649,7 +8659,7 @@
         }
       ],
       "priceFrom": 140000000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     },
     {
       "id": "yz250x",
@@ -8658,7 +8668,7 @@
       "name": "Yamaha YZ250X",
       "category": "off-road",
       "description": "Yamaha YZ250X direkayasa dengan semua keandalan dan daya tahan khas Yamaha. Motor 2-tak 249cc bertipe Cross Country (XC) ini lahir untuk memenangkan balapan Lintas Alam. Dilengkapi YPVS™ power valve, suspensi KYB® fully adjustable, ban Dunlop® Geomax AT81 18 inch, rantai sealed O-ring, frame aluminium presisi ringan, dan transmisi 5-speed rasio lebar.",
-      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202606031053343044T.png",
+      "featuredImage": "https://www.yamaha-motor.co.id/uploads/products/featured_image/202612111111295232L.png",
       "variants": [
         {
           "name": "YZ250X",
@@ -8668,7 +8678,7 @@
             {
               "name": "Blue",
               "hex": "#000088",
-              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026060310532432856X70087.png"
+              "image": "https://www.yamaha-motor.co.id/uploads/products/new_product_model_image/2026121111111837329G78374.png"
             }
           ]
         }
@@ -8834,7 +8844,7 @@
         }
       ],
       "priceFrom": 132000000,
-      "scrapedAt": "2026-12-07T00:53:34.347Z"
+      "scrapedAt": "2026-12-14T08:27:58.868Z"
     }
   ]
 }
